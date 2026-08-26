@@ -13,3 +13,13 @@ title: "Software"
 
 R package implementing statistical tests to reject the structural interpretation of a latent factor model.
 ::::
+
+:::: {layout="[1,4]" layout-valign="center"}
+::: text-center
+[![](https://raw.githubusercontent.com/felipelfv/rixcheck/main/man/figures/logo.svg){width="120px" fig-alt="rixcheck logo"}](https://github.com/felipelfv/rixcheck)
+
+**rixcheck**   [<i class="bi bi-github"></i>](https://github.com/felipelfv/rixcheck)
+:::
+
+R package that leverages {rix} and Nix to continuously verify that a project's computational environment still builds. It scaffolds GitHub Actions workflows and Dockerfiles that rebuild the pinned environment and re-run the analysis, aimed at researchers unfamiliar with Continuous Integration.
+::::
