@@ -26,7 +26,9 @@ title: "Curriculum vitae"
 
 -   February 2021 — June 2021 \| Research Project TEACHmi, Faculty of Psychology and Educational Sciences, University of Coimbra.
 
-## Poster Presentations and Talks
+## Presentations and Talks
+
+-   **Vieira, F. F.** (Presenting Author), Geller, J., & Rodrigues, B. (2026). rix: Ensuring Computational Reproducibility of Simulation Studies. Oral Presentation at the 1st Interdisciplinary Symposium on Meta Science for Methods Research (MSMR 2026), University of Zurich, Zurich, Switzerland, August 31st-September 1st, 2026.
 
 -   **Vieira, F. F.** (Presenting Author), Slupphaug, K. S., & Rosseel, Y. (2026). Evaluating Local Structural-After-Measurement (LSAM) and Traditional Approaches for the Estimation of Complex Nonlinear Effects Among Latent Variables. Oral Presentation at the SEM Working Group Meeting, organized by IBE and IFiS PAN, Warsaw, Poland, April 15th-17th, 2026.
 
