@@ -23,3 +23,15 @@ R package implementing statistical tests to reject the structural interpretation
 
 R package that leverages {rix} and Nix to continuously verify that a project's computational environment still builds. It scaffolds GitHub Actions workflows and Dockerfiles that rebuild the pinned environment and re-run the analysis, aimed at researchers unfamiliar with Continuous Integration.
 ::::
+
+## Contributions
+
+:::: {layout="[1,4]" layout-valign="center"}
+::: text-center
+**lavaan**   [<i class="bi bi-github"></i>](https://github.com/yrosseel/lavaan)
+
+[CRAN](https://cran.r-project.org/package=lavaan)
+:::
+
+R package for latent variable analysis, fitting models such as confirmatory factor analysis, structural equation models, and latent growth curve models. Listed as a contributor on CRAN.
+::::

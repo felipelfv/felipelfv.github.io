@@ -4,9 +4,9 @@ title: "Curriculum vitae"
 
 ## Education
 
--   2024-*present* \| PhD Researcher in Statistical Data Analysis, Department of Data-Analysis, Faculty of Psychology and Educational Sciences, Ghent University.
+-   2024-*present* \| Doctor (PhD) in Statistical Data Analysis, Faculty of Science, Ghent University.
 
--   2023-2026 \| Subsequent Master's degree in Statistical Data Analysis (M.Sc.), Faculty of Science, Ghent University. *Cum Laude*
+-   2023-2026 \| Master's degree in Statistical Data Analysis (M.Sc.), Faculty of Science, Ghent University. *Cum Laude*
 
 -   2021-2023 \| Master's degree in Psychology (Theory and Research) (M.Sc.), Faculty of Psychology and Educational Sciences, KU Leuven. *Cum Laude*
 
@@ -14,7 +14,7 @@ title: "Curriculum vitae"
 
 ## Work and Research Experience
 
--   2024-*present* \| PhD Researcher in Statistical Data Analysis, Department of Data-Analysis, Faculty of Psychology and Educational Sciences, Ghent University.
+-   2024-*present* \| PhD Researcher in Statistical Data Analysis, Department of General and Applied Psychology (previously, Department of Data Analysis), Faculty of Psychology and Educational Sciences, Ghent University.
 
 -   November 2023 - May 2024 \| Part-time Desk Researcher, Verian Group Belgium.
 
@@ -27,6 +27,10 @@ title: "Curriculum vitae"
 -   February 2021 — June 2021 \| Research Project TEACHmi, Faculty of Psychology and Educational Sciences, University of Coimbra.
 
 ## Presentations and Talks
+
+-   **Vieira, F. F.** (2026). The Causal Claim Hidden in Your Measurement Model: Testing the Structural Interpretation of Factor Models. Oral Presentation at the 1st Annual Meeting of the Theory Methods Society, Tilburg University, Tilburg, Netherlands, October 1st-2nd, 2026.
+
+-   **Vieira, F. F.** (2026). Reproducible Computing in R with {rix} and Nix (Webinar, Organized by GhentCORR). Ghent University, Online, September 15th, 2026.
 
 -   **Vieira, F. F.** (Presenting Author), Geller, J., & Rodrigues, B. (2026). rix: Ensuring Computational Reproducibility of Simulation Studies. Oral Presentation at the 1st Interdisciplinary Symposium on Meta Science for Methods Research (MSMR 2026), University of Zurich, Zurich, Switzerland, August 31st-September 1st, 2026.
 
@@ -43,6 +47,8 @@ title: "Curriculum vitae"
 ## Publications
 
 ### Peer-Reviewed Articles
+
+-   **Vieira, F. F.**, & Rosseel, Y. (2026). James–Stein estimation of structural equation models with latent variables: A case study with lavaan. *Journal of Reproducible Statistics*, *1*, 14. [https://doi.org/10.68365/jrepstat.2026.14](https://doi.org/10.68365/jrepstat.2026.14)
 
 -   **Vieira, F. F.**, Slupphaug, K., & Rosseel, Y. (2026). Evaluating local structural-after-measurement and traditional approaches for the estimation of complex nonlinear effects among latent variables. *Psychological Methods*. Advance online publication. [https://doi.org/10.1037/met0000851](https://doi.org/10.1037/met0000851)
 
